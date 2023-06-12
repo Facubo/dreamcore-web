@@ -1,0 +1,39 @@
+.textFadeIn {
+    -webkit-animation: fadein;
+    -moz-animation: fadein;
+    -ms-animation: fadein;
+    -o-animation: fadein;
+    animation: fadein;
+    animation-duration: 2s;
+}
+
+@keyframes fadein {
+    0% {
+        opacity: 0;
+        transform: translate(0px, 600px);
+    }
+    100% {
+        opacity: 1;
+        transform: translate(0px, 0px);
+    }
+}
+
+.textFadeInDelayed {
+    -webkit-animation: fadeindelay;
+    -moz-animation: fadeindelay;
+    -ms-animation: fadeindelay;
+    -o-animation: fadeindelay;
+    animation: fadeindelay;
+    animation-duration: 2s;
+}
+
+@keyframes fadeindelay {
+    0% {
+        opacity: 0;
+        transform: translate(0px, 800px);
+    }
+    100% {
+        opacity: 1;
+        transform: translate(0px, 0px);
+    }
+}
