@@ -10,8 +10,9 @@
 @keyframes fadein {
     0% {
         opacity: 0;
-        transform: translate(0px, 600px);
+        transform: translate(0px, -100px);
     }
+
     100% {
         opacity: 1;
         transform: translate(0px, 0px);
@@ -30,10 +31,30 @@
 @keyframes fadeindelay {
     0% {
         opacity: 0;
-        transform: translate(0px, 800px);
+        transform: translate(0px, -200px);
     }
+
     100% {
         opacity: 1;
         transform: translate(0px, 0px);
+    }
+}
+
+.objFadeIn {
+    -webkit-animation: objfade;
+    -moz-animation: objfade;
+    -ms-animation: objfade;
+    -o-animation: objfade;
+    animation: objfade;
+    animation-duration: 5s;
+}
+
+@keyframes objfade {
+    0% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
     }
 }
