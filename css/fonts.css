@@ -1,9 +1,12 @@
-.roboto
-{
+.roboto {
     font-family: 'Roboto', sans-serif;
     color: #ffffff;
 }
 
-.italianno{
-    font-family: 'Italianno', cursive;
+.italianno {
+    font-family: 'Italianno', sans-serif;
+}
+
+.vhs {
+    font-family: 'VCR OSD Mono', sans-serif;
 }
