@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/ids.css">
     <link rel="stylesheet" href="css/slideshow.css">
+    <link rel="stylesheet" href="css/responsive.css">
     <title>Dreamcore | Official Website</title>
     <meta name="description" content="Add to wishlist on Steam now!">
     <meta property="og:url" content="https://www.dreamcoregame.com">
@@ -37,46 +38,44 @@
 </head>
 
 <body class="roboto background bodyShadow">
-    <header id="fixed" style="translate: 0 -5px">
+    <header id="fixed">
         <nav>
-            <ul class="navLinks" style="display: inline-flex">
-                <li>
-                    <a class="absoluteFix headerFix" href="https://www.dreamcoregame.com">
-                        <img class="logo" src="img/logopng.png" alt="Home page"
-                            style="width: 48px; height: 48px; translate: 10px -2px;">
+            <ul class="navLinks">
+                <li style="text-align: left;">
+                    <a class="absoluteFix left" href="https://www.dreamcoregame.com">
+                        <img class="logo" src="img/logo.png" alt="Home page">
                         <p class="italianno"
-                            style="font-weight: 100; font-size: 48px; padding: 0 78.5rem 0 20px; translate: 0 7px;">
+                            style="text-align: right; line-height: 50px; font-weight: 100; font-size: 48px; translate: 0 0.1em; padding-right: 26.15em">
                             Dreamcore</p>
                     </a>
                 </li>
-                <div style="display: inline-flex; position: absolute; translate: 334% 0;">
-                    <li>
-                        <a target="_blank" href="https://www.patreon.com/ValenQpr">
-                            <img class="navIcons" src="https://www.svgrepo.com/show/512620/patreon-141.svg"
-                                alt="Patreon page">
-                            <p class="vhs navText">PATREON</p>
-                        </a>
-                    </li>
-                    <li>
-                        <a target="_blank" href="https://twitter.com/DreamcoreGame">
-                            <img class="navIcons"
-                                src="https://www.svgrepo.com/show/11841/twitter.svg"
-                                alt="Twitter page">
-                            <p class="vhs navText">TWITTER</p>
-                        </a>
-                    </li>
-                    <li>
-                        <a target="_blank" href="https://youtube.com/@DreamcoreGame">
-                            <img class="navIcons" src="https://www.svgrepo.com/show/140440/youtube.svg"
-                                alt="Youtube page">
-                            <p class="vhs navText">YOUTUBE</p>
-                        </a>
-                    </li>
-                </div>
+                <div class="spacer"></div>
+                <li>
+                    <a target="_blank" href="https://www.patreon.com/ValenQpr">
+                        <img class="navIcons" src="https://www.svgrepo.com/show/512620/patreon-141.svg"
+                            alt="Patreon page">
+                        <p class="vhs navText">PATREON</p>
+                    </a>
+                </li>
+                <li>
+                    <a target="_blank" href="https://twitter.com/DreamcoreGame">
+                        <img class="navIcons"
+                            src="https://www.svgrepo.com/show/11841/twitter.svg"
+                            alt="Twitter page">
+                        <p class="vhs navText">TWITTER</p>
+                    </a>
+                </li>
+                <li>
+                    <a target="_blank" href="https://youtube.com/@DreamcoreGame">
+                        <img class="navIcons" src="https://www.svgrepo.com/show/140440/youtube.svg"
+                            alt="Youtube page">
+                        <p class="vhs navText">YOUTUBE</p>
+                    </a>
+                </li>
             </ul>
         </nav>
     </header>
-    <section style="line-height: 64px;">
+    <section class="" style="line-height: 64px;">
         <div class="textFadeInDelayed">
             <span class="italianno"
                 style="color: #ffffff; font-size: 172px; text-shadow: 0 0 10px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.5), 0 0 30px rgba(0, 0, 0, 0.3);"><br>Dreamcore</span>
@@ -86,14 +85,14 @@
                 as never before<br><br><br><br></span>
         </div>
     </section>
-    <section class="objFadeIn" style="translate: 0 -40%">
+    <section class="objFadeIn responsive" style="translate: 0 -40%">
         <iframe width="640" height="360" src="https://www.youtube.com/embed/qvJlovDihjI"
             title="Dreamcore - Gameplay Showcase (Unreal Engine 5)" frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen></iframe><br>
         <ul class="absoluteFix" style="display: inline-flexbox; list-style: none;">
             <li style="translate: 120% -130%">
-                <a onclick="fixElement()" class="a" target="_blank" href="https://www.unrealengine.com/es-ES">
+                <a target="_blank" href="https://www.unrealengine.com/es-ES">
                     <img class="socialButtons"
                         src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Unreal_Engine_Logo.svg/512px-Unreal_Engine_Logo.svg.png"
                         alt="Unreal Engine Logo">
@@ -113,7 +112,7 @@
             </li>
         </ul>
     </section>
-    <section style="padding-top: 10%; padding-bottom: 30%">
+    <section class="responsive" style="padding-top: 10%; padding-bottom: 30%">
         <div>
             <div class="slideshow firstObject" style="translate: -28% 0">
                 <h2 class="vhs"
@@ -177,7 +176,7 @@
             </div>
         </div>
     </section>
-    <section>
+    <section class="responsive">
         <img src="img/index/faq.jpg" alt="" style="width: 100%; padding-bottom: 8%; z-index: 2">
         <div class="divFix" style="height: 1rem;"> <!-- MFW background-image:(img) doesn't wanna work -->
             <h3 class="vhs thirdObject"
@@ -214,7 +213,7 @@
             </ul>
         </div>
     </section>
-    <section style="translate: 0 -5%; padding: 5% 0 12% 0">
+    <section class="responsive" style="translate: 0 -5%; padding: 5% 0 12% 0">
         <div>
             <h4 class="vhs"
                 style="font-weight: 1; display: inline-block; font-size: 100px; translate: 0 -2rem;">
