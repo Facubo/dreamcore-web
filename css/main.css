@@ -14,22 +14,18 @@ a:hover {
 .background {
     position: relative;
     background-image: url(https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDdjZTYyMjNkZmM0YzNhNTA2NmE0NWY5N2NhZDQ1MWJlOWU0OTk4MCZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/FywgI6LHRASqFaJOXs/giphy.gif);
-    background-position-y: -107px;
+    background-position-y: -5em;
     background-repeat: no-repeat;
     background-size: 100%;
     backdrop-filter: brightness(25%)
 }
 
-.bodyColor {
+.bodyShadow {
+    box-shadow: inset 0 -197.7rem 20px 0px #030303;
     background-color: #030303
 }
 
-.bodyShadow {
-    box-shadow: inset 0 -197.7rem 20px 0px #030303;
-}
-
 .btn {
-
     display: inline-flex;
     translate: 0 -1700%;
     color: black;
@@ -70,42 +66,20 @@ a:hover {
     width: 160%;
 }
 
-.fieldsetCustom {
-    width: 250px;
-    height: 100px;
-    margin: 5px 1px;
-    font-size: 14px;
-    padding-top: 10px;
-    padding-left: 10px;
-    padding-bottom: 10px;
-    overflow: hidden
-}
-
-.headerButton {
-    max-width: 500px;
-    text-align: center;
-    line-height: 132px
-}
-
-/* NON'T N'T */
-.headerFix {
-    line-height: 61.5px;
-}
-
-.navLinks {
+.navLinks, ul.navLinks > div {
     list-style: none;
     overflow: hidden;
-    display: inline-block;
+    display: inline-flex;
 }
 
-.navLinks li a {
+.navLinks li a { /* Actual navLinks */
     position: relative;
     display: inline-block;
     transition: all .2s ease 0s;
     border-bottom: 2px solid #0d0d0d;
 }
 
-.navLinks>li>a {
+.navLinks > li > a { /* "Dreamcore" title */
     position: relative;
     display: inline-block;
     transition: all .2s ease 0s;
@@ -177,6 +151,15 @@ a:hover {
 .fourthObject.active {
     transform: translateY(-100px);
     opacity: 1;
+}
+
+.logo {
+    width: 64px;
+    height: 64px;
+    filter: invert(1);
+    padding: 10px 10px 16px 10px;
+    scale: 1.25;
+    padding-left: 1rem
 }
 
 ul>li>a {
