@@ -418,7 +418,7 @@
         font-size: 30px;
         text-align: left;
         width: 20%;
-        translate: 62% -260%;
+        translate: 62% -200%;
         margin: 3rem;
         background-color: rgba(0, 0, 0, 0.0);
         padding: 1rem;
@@ -435,7 +435,7 @@
         font-weight: 100;
         font-size: 140px;
         text-align: center;
-        translate: 0 -630%;
+        translate: 0 -530%;
         text-shadow: 0 0 10px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.5), 0 0 30px rgba(0, 0, 0, 0.3);
     }
 
@@ -447,7 +447,7 @@
     }
 
     section.faqDummy.objFadeIn {
-        translate: 0 15% !important;
+        translate: 0 5% !important;
     }
 }
 
