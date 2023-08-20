@@ -11,6 +11,51 @@ a:hover {
     position: absolute;
 }
 
+.discordDummy {
+    display: inline-flex;
+    padding: 2em;
+}
+
+.titleText {
+    font-size: 172px;
+    color: #ffffff;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.5), 0 0 30px rgba(0, 0, 0, 0.3);
+    line-height: 64px
+}
+
+.subText {
+    font-size: 38px;
+    padding-bottom: 1em;
+    line-height: 64px;
+    font-weight: 100;
+    color: #ffffff;
+}
+
+.socialButtons {
+    filter: invert(1);
+    width: 256px;
+    height: auto;
+}
+
+.firstSlideshow {
+    padding-top: 10%;
+    padding-bottom: 30%;
+}
+
+section.firstSlideshow > div.slideshow.firstObject {
+    translate: -28% 0
+}
+
+.faqBg {
+    opacity: 0;
+    width: 100%;
+    z-index: 2
+}
+
+.iframeFix {
+    scale: 1
+}
+
 .background {
     position: relative;
     background-image: url(https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDdjZTYyMjNkZmM0YzNhNTA2NmE0NWY5N2NhZDQ1MWJlOWU0OTk4MCZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/FywgI6LHRASqFaJOXs/giphy.gif);
@@ -40,8 +85,117 @@ a:hover {
     background-color: white;
 }
 
+.upcomingMaps {
+    position: absolute; display: inline-block; font-size: 72px; translate: -161% 0
+}
+
+.upcomingMapsText {
+    text-align: left;
+    font-weight: 100;
+    position: absolute;
+    display: inline-block;
+    font-size: 34px;
+    translate: -122.5% 30%
+}
+
+.dreampools {
+    font-weight: 1;
+    position: absolute;
+    display: inline-block;
+    font-size: 72px;
+    translate: 230% 0
+}
+
+.dreampoolsText {
+    text-align: left;
+    font-weight: 100;
+    position: absolute;
+    display: inline-block;
+    font-size: 34px;
+    translate: 135% 30%
+}
+
 .divFix {
-    translate: 0 -900%;
+    height: 1rem;
+    translate: 0 -90%;
+}
+
+.dreampoolsSlideshow, .comingSoonSlideshow {
+    translate: inherit;
+}
+
+section > div.faq.roboto > div > p {
+    font-size: 30px;
+    text-align: left;
+    width: 20%;
+    translate: 62% -280%;
+    margin: 3rem;
+    background-color: rgba(0, 0, 0, 0.0);
+    padding: 1rem;
+    transition: all 0.25s ease;
+    border: 1px white solid;
+}
+
+section > div.faq.roboto > div > p:hover {
+    scale: 1.05;
+}
+
+
+section > div.faq.roboto > div.closeDummy {
+    translate: 0 -85%
+}
+
+.faq {
+    font-weight: 100;
+    font-size: 32px;
+    text-align: center;
+    max-height: 2rem;
+}
+
+footer > div > p {
+    font-weight: bold;
+    text-align: left;
+    padding-left: 2%;
+    color: #6f6f6f;
+}
+
+.facubo {
+    translate: 0 -100%;
+    text-align: right;
+    padding-right: 3rem;
+}
+
+section > div.faq.roboto {
+    height: 400%
+}
+
+.contactUs {
+    scale: 1;
+    translate: 0 -5%;
+    padding: 5% 0 12% 0
+}
+
+section.contactUs > div > h4.vhs {
+    font-weight: 1;
+    display: inline-block;
+    font-size: 100px;
+    translate: 0 -2rem
+}
+
+section.contactUs > div > p.roboto {
+    font-weight: 100;
+    font-size: 24px
+}
+
+section.contactUs > div > a.roboto.btn {
+    translate: 0 40%;
+    padding: 2rem
+}
+
+
+section.contactUs > div > a.dummy.roboto.btn {
+    translate: 0 50%;
+    padding: 1rem 4rem 1rem 4rem
 }
 
 .btn:hover {
@@ -66,10 +220,11 @@ a:hover {
     width: 160%;
 }
 
-.navLinks, ul.navLinks > div {
+.navLinks {
     list-style: none;
     overflow: hidden;
     display: inline-flex;
+    justify-content: center;
 }
 
 .navLinks li a { /* Actual navLinks */
@@ -83,7 +238,7 @@ a:hover {
     position: relative;
     display: inline-block;
     transition: all .2s ease 0s;
-    border-bottom: 2px solid #0f0f0f;
+    border-bottom: 2px solid #0d0d0d;
 }
 
 .navLinks li a:hover {
@@ -154,44 +309,66 @@ a:hover {
 }
 
 .logo {
-    width: 64px;
-    height: 64px;
     filter: invert(1);
-    padding: 10px 10px 16px 10px;
-    scale: 1.25;
-    padding-left: 1rem
+    padding: 10px;
+    padding-right: 76.8em;
+    height: 4rem;
+    padding-left: 1em
 }
 
-ul>li>a {
+.splashScreen {
+    display: block;
+}
+
+section > div.splashScreen > a {
+    display: inline-flex;
+    padding: 3em;
+    translate: 0 -4.5em;
+}
+
+section>div.splashScreen>a, section>a.discordDummy {
     filter: brightness(85%);
 }
 
-ul>li>a:hover {
+section>div.splashScreen>a:hover, section>a.discordDummy:hover {
     filter: brightness(1);
 }
 
-ul>li>a>img.socialButtons {
+section>div.splashScreen>a>img.socialButtons, section>a.discordDummy>img.socialButtons {
     transition: transform 0.25s ease
 }
 
-ul>li>a>img.socialButtons:hover {
-    transform: scale(1.05);
+section>div.splashScreen>a>img.socialButtons:hover, section>a.discordDummy>img.socialButtons:hover  {
+    transform: scale(1.01);
 }
 
-section>div>div.slideshow.firstObject>a.prev.vhs>img,
-section>div>div.slideshow.firstObject>a.next.vhs>img,
-section>div>div.slideshow.secondObject>a.prev.vhs>img,
-section>div>div.slideshow.secondObject>a.next.vhs>img {
+section>div.slideshow.firstObject>a.prev.vhs>img,
+section>div.slideshow.firstObject>a.next.vhs>img,
+section>div.slideshow.secondObject>a.prev.vhs>img,
+section>div.slideshow.secondObject>a.next.vhs>img {
     transition: transform 0.25s ease;
     border-width: 2px;
     border-style: solid;
-    border-color: #030303;
+    border-color: #030303
 }
 
-section>div>div.slideshow.firstObject>a.prev.vhs>img:hover,
-section>div>div.slideshow.firstObject>a.next.vhs>img:hover,
-section>div>div.slideshow.secondObject>a.prev.vhs>img:hover,
-section>div>div.slideshow.secondObject>a.next.vhs>img:hover {
+section>div.slideshow.firstObject>a.prev.vhs>img:hover,
+section>div.slideshow.firstObject>a.next.vhs>img:hover,
+section>div.slideshow.secondObject>a.prev.vhs>img:hover,
+section>div.slideshow.secondObject>a.next.vhs>img:hover {
     transform: scale(1.05);
     border-color: white;
+}
+
+section.firstSlideshow > div.slideshow.firstObject > div.mySlides1.fade > img,
+section.firstSlideshow > div.slideshow.secondObject > div.mySlides2.fade > img {
+    width: 112.5%
+}
+
+section.firstSlideshow > div.slideshow.firstObject > div.mySlides1.fade, section.firstSlideshow > div.slideshow.secondObject > div.mySlides2.fade {
+    translate: 6.25% 0
+}
+
+section.firstSlideshow > div.slideshow.secondObject {
+    translate: 0 130%
 }

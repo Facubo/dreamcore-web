@@ -1,0 +1,584 @@
+@media (min-width: 1210px) {
+    .logo {
+        filter: invert(1);
+        padding: 10px;
+        padding-right: 33.4em !important;
+        height: 4rem;
+        padding-left: 1em
+    }
+
+    .titleText {
+        font-size: 140px;
+        color: #ffffff;
+        text-shadow: 0 0 6px rgba(0, 0, 0, 0.8), 0 0 10px rgba(0, 0, 0, 0.5), 0 0 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .subText {
+        font-size: 29px;
+    }
+
+    .socialButtons {
+        filter: invert(1);
+        width: 192px;
+        height: auto;
+    }
+
+    .iframeFix {
+        scale: 0.7;
+        translate: 0 -20%;
+    }
+
+    section>div.splashScreen>a {
+        display: inline-flex;
+        padding: 0.1em;
+        translate: 0 -10em;
+    }
+
+    .discordDummy {
+        display: inline-flex;
+        padding: 1em;
+        translate: 0 -160%
+    }
+
+    .bodyShadow {
+        box-shadow: inset 0 -174.4rem 20px 0px #030303;
+    }
+
+    .background {
+        position: relative;
+        background-image: url(https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDdjZTYyMjNkZmM0YzNhNTA2NmE0NWY5N2NhZDQ1MWJlOWU0OTk4MCZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/FywgI6LHRASqFaJOXs/giphy.gif);
+        background-position-y: 0;
+        background-repeat: no-repeat;
+        background-size: 100%;
+        backdrop-filter: brightness(25%)
+    }
+
+    .slideshowFix {
+        max-height: 70rem;
+    }
+
+    .dreampoolsSlideshow {
+        scale: 0.65;
+        translate: -51% -30% !important;
+    }
+
+    .comingSoonSlideshow {
+        scale: 0.65;
+        translate: 33% -30% !important;
+    }
+
+    section>div.faq.roboto>div>p {
+        font-size: 30px;
+        text-align: left;
+        width: 20%;
+        translate: 40% -170%;
+        margin: 3rem;
+        background-color: rgba(0, 0, 0, 0.0);
+        padding: 1rem;
+        transition: all 0.25s ease;
+        border: 1px white solid;
+        scale: 0.9 !important
+    }
+
+    section>div.faq.roboto>div.closeDummy {
+        translate: 0 -60%
+    }
+
+    h3.vhs.thirdObject {
+        scale: 0.85 !important;
+        -webkit-text-stroke: 3px #000000;
+        font-weight: 100;
+        font-size: 140px;
+        text-align: center;
+        translate: 0 -600%;
+        text-shadow: 0 0 10px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.5), 0 0 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .faq {
+        font-weight: 100;
+        font-size: 32px;
+        text-align: center;
+        max-height: 16rem;
+    }
+
+    .contactUs {
+        scale: 0.85;
+        translate: 0 12%;
+        padding: 5% 0 12% 0
+    }
+}
+
+@media (min-width: 1290px) and (min-width: 1294px) {
+    .logo {
+        filter: invert(1);
+        padding: 10px;
+        padding-right: 38.4em !important;
+        height: 4rem;
+        padding-left: 1em
+    }
+
+    .mainTitle {
+        scale: 0.85;
+        translate: 0 -10%
+    }
+
+    .iframeFix {
+        scale: 0.7;
+        translate: 0 -30%;
+    }
+
+    .socialButtons {
+        translate: 0 -40%;
+        filter: invert(1);
+        width: 162px;
+        height: auto;
+    }
+
+    .bodyShadow {
+        box-shadow: inset 0 -175.2rem 20px 0px #030303 !important;
+    }
+
+    .discordDummy {
+        display: inline-flex;
+        padding: 1em;
+        translate: 0 -220%
+    }
+
+    .slideshowFix {
+        max-height: 70rem;
+    }
+
+    .dreampoolsSlideshow {
+        scale: 0.7;
+        translate: -53% -20% !important;
+    }
+
+    .comingSoonSlideshow {
+        scale: 0.7;
+        translate: 34% -20% !important;
+    }
+
+    section>div.faq.roboto>div>p {
+        font-size: 30px;
+        text-align: left;
+        width: 20%;
+        translate: 46% -170%;
+        margin: 3rem;
+        background-color: rgba(0, 0, 0, 0.0);
+        padding: 1rem;
+        transition: all 0.25s ease;
+        border: 1px white solid;
+        scale: 0.9 !important
+    }
+
+    section>div.faq.roboto>div.closeDummy {
+        translate: 0 -60%
+    }
+
+    h3.vhs.thirdObject {
+        scale: 0.85 !important;
+        -webkit-text-stroke: 3px #000000;
+        font-weight: 100;
+        font-size: 140px;
+        text-align: center;
+        translate: 0 -600%;
+        text-shadow: 0 0 10px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.5), 0 0 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .faq {
+        font-weight: 100;
+        font-size: 32px;
+        text-align: center;
+        max-height: 16rem;
+    }
+
+    .contactUs {
+        scale: 0.85;
+        translate: 0 12%;
+        padding: 5% 0 12% 0
+    }
+}
+
+@media (min-width: 1370px) {
+    .logo {
+        filter: invert(1);
+        padding: 10px;
+        padding-right: 43.4em !important;
+        height: 4rem;
+        padding-left: 1em
+    }
+
+    .background {
+        position: relative;
+        background-image: url(https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDdjZTYyMjNkZmM0YzNhNTA2NmE0NWY5N2NhZDQ1MWJlOWU0OTk4MCZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/FywgI6LHRASqFaJOXs/giphy.gif);
+        background-position-y: 4em;
+        background-repeat: no-repeat;
+        background-size: 100%;
+        backdrop-filter: brightness(25%)
+    }
+
+    .bodyShadow {
+        box-shadow: inset 0 -191.3rem 20px 0px #030303 !important;
+    }
+
+    .mainTitle {
+        scale: 1;
+        translate: 0 0
+    }
+
+    .iframeFix {
+        scale: 0.7;
+        translate: 0 -10%;
+    }
+
+    section>div.splashScreen>a {
+        display: inline-flex;
+        padding: 0.1em;
+        translate: 0 -6em;
+    }
+
+    .discordDummy {
+        display: inline-flex;
+        padding: 1em;
+        translate: 0 -90%
+    }
+
+    .socialButtons {
+        filter: invert(1);
+        width: 192px;
+        height: auto;
+        translate: 0 -10%
+    }
+
+    .slideshowFix {
+        scale: 0.8
+    }
+
+    .dreampoolsSlideshow {
+        scale: 0.9;
+        translate: -68% 0 !important;
+    }
+
+    .comingSoonSlideshow {
+        scale: 0.9;
+        translate: 48% 20% !important;
+    }
+
+    section>div.faq.roboto>div>p {
+        scale: 1 !important;
+        font-size: 30px;
+        text-align: left;
+        width: 20%;
+        translate: 49% -260%;
+        margin: 3rem;
+        background-color: rgba(0, 0, 0, 0.0);
+        padding: 1rem;
+        transition: all 0.25s ease;
+        border: 1px white solid;
+    }
+
+    section>div.faq.roboto>div.closeDummy {
+        translate: 0 -40%
+    }
+
+    h3.vhs.thirdObject {
+        scale: 1 !important;
+        -webkit-text-stroke: 3px #000000;
+        font-weight: 100;
+        font-size: 140px;
+        text-align: center;
+        translate: 0 -750%;
+        text-shadow: 0 0 10px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.5), 0 0 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .faq {
+        font-weight: 100;
+        font-size: 32px;
+        text-align: center;
+        max-height: 35rem;
+    }
+
+    section.faqDummy.objFadeIn {
+        translate: 0 20% !important;
+    }
+
+    .contactUs {
+        scale: 1;
+        translate: 0 -5%;
+        padding: 5% 0 12% 0
+    }
+}
+
+@media (min-width: 1530px) {
+    .logo {
+        filter: invert(1);
+        padding: 10px;
+        padding-right: 53.4em !important;
+        height: 4rem;
+        padding-left: 1em
+    }
+
+    .bodyShadow {
+        box-shadow: inset 0 -185.1rem 20px 0px #030303 !important;
+    }
+
+    .discordDummy {
+        display: inline-flex;
+        padding: 1em;
+        translate: 0 -20%
+    }
+
+    section.firstSlideshow {
+        translate: 0 10%;
+        scale: 0.85
+    }
+
+    .dreampoolsSlideshow {
+        scale: 1;
+        translate: -22% 0% !important;
+    }
+
+    .comingSoonSlideshow {
+        scale: 0.95;
+        translate: -2% 150% !important;
+    }
+
+    section>div.faq.roboto>div>p {
+        font-size: 30px;
+        text-align: left;
+        width: 20%;
+        translate: 62% -220%;
+        margin: 3rem;
+        background-color: rgba(0, 0, 0, 0.0);
+        padding: 1rem;
+        transition: all 0.25s ease;
+        border: 1px white solid;
+    }
+
+    section>div.faq.roboto>div.closeDummy {
+        translate: 0 -60%
+    }
+
+    h3.vhs.thirdObject {
+        -webkit-text-stroke: 3px #000000;
+        font-weight: 100;
+        font-size: 140px;
+        text-align: center;
+        translate: 0 -610%;
+        text-shadow: 0 0 10px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.5), 0 0 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .faq {
+        font-weight: 100;
+        font-size: 32px;
+        text-align: center;
+        max-height: 30rem;
+    }
+
+    section.faqDummy.objFadeIn {
+        translate: 0 0;
+    }
+}
+
+@media (min-width: 1610px) {
+    .logo {
+        filter: invert(1);
+        padding: 10px;
+        padding-right: 58.4em !important;
+        height: 4rem;
+        padding-left: 1em
+    }
+
+    .socialButtons {
+        filter: invert(1);
+        width: 256px;
+        height: auto;
+    }
+
+    .bodyShadow {
+        box-shadow: inset 0 -183.8rem 20px 0px #030303 !important;
+    }
+
+    section.firstSlideshow {
+        translate: 0 10%;
+        scale: 0.85
+    }
+
+    .dreampoolsSlideshow {
+        scale: 1;
+        translate: -25% 0% !important;
+    }
+
+    .comingSoonSlideshow {
+        scale: 1;
+        translate: 0 150% !important;
+    }
+
+    section>div.faq.roboto>div>p {
+        font-size: 30px;
+        text-align: left;
+        width: 20%;
+        translate: 62% -260%;
+        margin: 3rem;
+        background-color: rgba(0, 0, 0, 0.0);
+        padding: 1rem;
+        transition: all 0.25s ease;
+        border: 1px white solid;
+    }
+
+    section>div.faq.roboto>div.closeDummy {
+        translate: 0 -40%
+    }
+
+    h3.vhs.thirdObject {
+        -webkit-text-stroke: 3px #000000;
+        font-weight: 100;
+        font-size: 140px;
+        text-align: center;
+        translate: 0 -630%;
+        text-shadow: 0 0 10px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.5), 0 0 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .faq {
+        font-weight: 100;
+        font-size: 32px;
+        text-align: center;
+        max-height: 25rem;
+    }
+
+    section.faqDummy.objFadeIn {
+        translate: 0 15% !important;
+    }
+}
+
+@media (min-width: 1850px) {
+    .logo {
+        filter: invert(1);
+        padding: 10px;
+        padding-right: 73.4em !important;
+        height: 4rem;
+        padding-left: 1em
+    }
+
+    .bodyShadow {
+        box-shadow: inset 0 -185.2rem 20px 0px #030303 !important;
+    }
+
+    .titleText {
+        font-size: 172px;
+        color: #ffffff;
+        text-shadow: 0 0 10px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.5), 0 0 30px rgba(0, 0, 0, 0.3);
+        line-height: 64px
+    }
+
+    .subText {
+        font-size: 38px;
+        padding-bottom: 1em;
+        line-height: 100px;
+        font-weight: 100;
+        color: #ffffff;
+    }
+
+    .socialButtons {
+        filter: invert(1);
+        width: 256px;
+        height: auto;
+    }
+
+    .iframeFix {
+        scale: 1;
+        translate: 0 0;
+    }
+
+    section>div.splashScreen>a {
+        display: inline-flex;
+        padding: 3em;
+        translate: 0 -4.5em;
+    }
+
+    .background {
+        position: relative;
+        background-image: url(https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExMDdjZTYyMjNkZmM0YzNhNTA2NmE0NWY5N2NhZDQ1MWJlOWU0OTk4MCZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/FywgI6LHRASqFaJOXs/giphy.gif);
+        background-position-y: -5em;
+        background-repeat: no-repeat;
+        background-size: 100%;
+        backdrop-filter: brightness(25%)
+    }
+
+    .discordDummy {
+        display: inline-flex;
+        padding: 1em;
+        translate: 0 0
+    }
+
+    section.firstSlideshow {
+        translate: 0 0;
+        scale: 1
+    }
+
+    .dreampoolsSlideshow {
+        scale: 1;
+        translate: -25% 10% !important;
+    }
+
+    .comingSoonSlideshow {
+        scale: 1;
+        translate: 0 150% !important;
+    }
+
+    section>div.faq.roboto>div>p {
+        font-size: 30px;
+        text-align: left;
+        width: 20%;
+        translate: 62% -280%;
+        margin: 3rem;
+        background-color: rgba(0, 0, 0, 0.0);
+        padding: 1rem;
+        transition: all 0.25s ease;
+        border: 1px white solid;
+    }
+
+    section>div.faq.roboto>div.closeDummy {
+        translate: 0 -85%
+    }
+
+    h3.vhs.thirdObject {
+        -webkit-text-stroke: 3px #000000;
+        font-weight: 100;
+        font-size: 140px;
+        text-align: center;
+        translate: 0 -690%;
+        text-shadow: 0 0 10px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.5), 0 0 30px rgba(0, 0, 0, 0.3);
+    }
+
+    .faq {
+        font-weight: 100;
+        font-size: 32px;
+        text-align: center;
+        max-height: 8rem;
+    }
+
+    section.faqDummy.objFadeIn {
+        translate: 0 12% !important;
+    }
+}
+
+@media (min-width: 2087px) {
+    .logo {
+        filter: invert(1);
+        padding: 10px;
+        padding-right: 87.3em;
+        height: 4rem;
+        padding-left: 1em
+    }
+}
+
+@media (min-width: 2348px) {
+    .logo {
+        filter: invert(1);
+        padding: 10px;
+        padding-right: 103.6em;
+        height: 4rem;
+        padding-left: 1em
+    }
+}
