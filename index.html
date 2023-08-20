@@ -11,7 +11,9 @@
     <link rel="stylesheet" href="css/main.css">
     <link rel="stylesheet" href="css/ids.css">
     <link rel="stylesheet" href="css/slideshow.css">
-    <link rel="stylesheet" href="css/responsive.css">
+    <link id="styleLink" rel="stylesheet" href="css/opera-gx.css" disabled>
+    <link id="styleLink" rel="stylesheet" href="css/edge.css" disabled>
+    <link id="styleLink" rel="stylesheet" href="css/responsive.css" disabled>
     <title>Dreamcore | Official Website</title>
     <meta name="description" content="Add to wishlist on Steam now!">
     <meta property="og:url" content="https://www.dreamcoregame.com">
@@ -27,7 +29,7 @@
     <meta name="twitter:image" content="https://i.ibb.co/CPKDBVx/Template-Recovered.png">
     <script src="js/slideshow.js"></script>
     <script src="js/scroll.js"></script>
-    <script src="js/emailbutton.js"></script>
+    <script src="js/explorer.js"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;300&display=swap" rel="stylesheet">
@@ -38,18 +40,14 @@
 </head>
 
 <body class="roboto background bodyShadow">
-    <header id="fixed">
+    <header id="sticky">
         <nav>
             <ul class="navLinks">
-                <li style="text-align: left;">
-                    <a class="absoluteFix left" href="https://www.dreamcoregame.com">
-                        <img class="logo" src="img/logo.png" alt="Home page">
-                        <p class="italianno"
-                            style="text-align: right; line-height: 50px; font-weight: 100; font-size: 48px; translate: 0 0.1em; padding-right: 26.15em">
-                            Dreamcore</p>
+                <li>
+                    <a class="absoluteFix" href="https://www.dreamcoregame.com">
+                        <img class="logo" src="img/logo_text.png" alt="Home page">
                     </a>
                 </li>
-                <div class="spacer"></div>
                 <li>
                     <a target="_blank" href="https://www.patreon.com/ValenQpr">
                         <img class="navIcons" src="https://www.svgrepo.com/show/512620/patreon-141.svg"
@@ -59,8 +57,7 @@
                 </li>
                 <li>
                     <a target="_blank" href="https://twitter.com/DreamcoreGame">
-                        <img class="navIcons"
-                            src="https://www.svgrepo.com/show/11841/twitter.svg"
+                        <img class="navIcons" src="https://www.svgrepo.com/show/11841/twitter.svg"
                             alt="Twitter page">
                         <p class="vhs navText">TWITTER</p>
                     </a>
@@ -75,164 +72,141 @@
             </ul>
         </nav>
     </header>
-    <section class="" style="line-height: 64px;">
+    <section class="mainTitle">
         <div class="textFadeInDelayed">
-            <span class="italianno"
-                style="color: #ffffff; font-size: 172px; text-shadow: 0 0 10px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.5), 0 0 30px rgba(0, 0, 0, 0.3);"><br>Dreamcore</span>
+            <span class="italianno titleText"><br>Dreamcore</span>
         </div>
-        <div class="textFadeIn">
-            <span class="textFadeIn" style="font-weight: 100; color: #ffffff; font-size: 38px">Experience liminal spaces
-                as never before<br><br><br><br></span>
+        <div class="textFadeIn subText">
+            <span class="textFadeIn">Experience liminal spaces as never before</span>
         </div>
     </section>
-    <section class="objFadeIn responsive" style="translate: 0 -40%">
-        <iframe width="640" height="360" src="https://www.youtube.com/embed/qvJlovDihjI"
-            title="Dreamcore - Gameplay Showcase (Unreal Engine 5)" frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen></iframe><br>
-        <ul class="absoluteFix" style="display: inline-flexbox; list-style: none;">
-            <li style="translate: 120% -130%">
-                <a target="_blank" href="https://www.unrealengine.com/es-ES">
-                    <img class="socialButtons"
-                        src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Unreal_Engine_Logo.svg/512px-Unreal_Engine_Logo.svg.png"
-                        alt="Unreal Engine Logo">
-                </a>
-            </li>
-            <li style="translate: 515% -200%">
-                <a target="_blank" href="https://store.steampowered.com/app/2453060/Dreamcore/">
-                    <img class="socialButtons" src="img/index/steam-wishlist.png" alt="Wishlist on steam"><br>
-                </a>
-            </li>
-            <li style="translate: 320% -750%">
-                <a target="_blank" href="https://discord.gg/ggA5EvcfeR">
-                    <img class="socialButtons"
-                        src="https://assets-global.website-files.com/6257adef93867e50d84d30e2/636e0b5061df290f5892d944_full_logo_black_RGB.svg"
-                        alt="Join our Discord">
-                </a>
-            </li>
-        </ul>
+    <section class="objFadeIn">
+        <div class="splashScreen">
+            <a target="_blank" href="https://www.unrealengine.com/es-ES">
+                <img class="socialButtons"
+                    src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Unreal_Engine_Logo.svg/512px-Unreal_Engine_Logo.svg.png"
+                    alt="Unreal Engine Logo">
+            </a>
+            <iframe class="iframeFix" width="720" height="405" src="https://www.youtube.com/embed/qvJlovDihjI"
+                title="Dreamcore - Gameplay Showcase (Unreal Engine 5)" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+            </iframe>
+            <a target="_blank" href="https://store.steampowered.com/app/2453060/Dreamcore/">
+                <img class="socialButtons" src="img/index/steam-wishlist.png" alt="Wishlist on steam"><br>
+            </a>
+        </div>
+        <a class="discordDummy" target="_blank" href="https://discord.gg/ggA5EvcfeR">
+            <img class="socialButtons"
+                src="https://assets-global.website-files.com/6257adef93867e50d84d30e2/636e0b5061df290f5892d944_full_logo_black_RGB.svg"
+                alt="Join our Discord">
+        </a>
     </section>
-    <section class="responsive" style="padding-top: 10%; padding-bottom: 30%">
-        <div>
-            <div class="slideshow firstObject" style="translate: -28% 0">
-                <h2 class="vhs"
-                    style="font-weight: 1; position: absolute; display: inline-block; font-size: 72px; translate: 230% 0">
-                    DREAMPOOLS</h2>
-                <div class="roboto"
-                    style="text-align: left; font-weight: 100; position: absolute; display: inline-block; font-size: 34px; translate: 135% 30%">
-                    Step into an immersive and enigmatic labyrinth, where every twist and turn reveals new mysteries in the aesthetics of an uncanny pool-like world. With a non-linear structure, you'll have the freedom to explore the depths of this captivating realm firsthand. Decipher the puzzles within the popular dreampools of the internet.</div>
-                <div class="mySlides1 fade" style="display: block; translate: 6.25% 0">
-                    <img src="img/index/dreampools/scr1.jpg" style="width:112.5%">
-                </div>
-                <div class="mySlides1 fade" style="translate: 6.25% 0">
-                    <img src="img/index/dreampools/scr2.jpg" style="width:112.5%">
-                </div>
-                <div class="mySlides1 fade" style="translate: 6.25% 0">
-                    <img src="img/index/dreampools/scr3.jpg" style="width:112.5%">
-                </div>
-                <div class="mySlides1 fade" style="translate: 6.25% 0">
-                    <img src="img/index/dreampools/scr4.jpg" style="width:112.5%">
-                </div>
-                <div class="mySlides1 fade" style="translate: 6.25% 0">
-                    <img src="img/index/dreampools/scr5.jpg" style="width:112.5%">
-                </div>
-                <div class="mySlides1 fade" style="translate: 6.25% 0">
-                    <img src="img/index/dreampools/scr6.jpg" style="width:112.5%">
-                </div>
-                <div class="mySlides1 fade" style="translate: 6.25% 0">
-                    <img src="img/index/dreampools/scr7.jpg" style="width:112.5%">
-                </div>
-                <div class="mySlides1 fade" style="translate: 6.25% 0">
-                    <img src="img/index/dreampools/scr8.jpg" style="width:112.5%">
-                </div>
-                <div class="mySlides1 fade" style="translate: 6.25% 0">
-                    <img src="img/index/dreampools/scr9.jpg" style="width:112.5%">
-                </div>
-                <a class="prev vhs" onclick="plusSlides(-1, 0)"><img src="img/index/arrowprev.png"
-                        style="translate: -155% -35%; max-width:35%" alt=""></a>
-                <a class="next vhs" onclick="plusSlides(1, 0)"><img src="img/index/arrownext.png"
-                        style="translate: 165% -35%; max-width:35%" alt=""></a>
+    <section class="firstSlideshow slideshowFix">
+        <div class="slideshow firstObject dreampoolsSlideshow">
+            <div class="mySlides1 fade" style="display: block;">
+                <img src="img/index/dreampools/scr1.jpg">
             </div>
-            <div class="slideshow secondObject" style="translate: 0 130%">
-                <div class="vhs"
-                    style="position: absolute; display: inline-block; font-size: 72px; translate: -161% 0">
-                    UPCOMING MAPS</div>
-                <div class="roboto"
-                    style="text-align: left; font-weight: 100; position: absolute; display: inline-block; font-size: 34px; translate: -122.5% 30%">
-                    Presently, our efforts are aimed at the development of multiple maps, and we nurture a compelling vision to extend further the frontiers of liminal spaces. Our ambitious goal is to magnify these spaces to their utmost potential, crafting an immersive and unparalleled experience that surpasses your expectations.</div>
-                <div class="mySlides2 fade" style="display: block; translate: 6.25% 0">
-                    <img src="img/index/comingsoon/scr1.jpg" style="width: 112.5%">
-                </div>
-                <div class="mySlides2 fade" style="translate: 6.25% 0">
-                    <img src="img/index/comingsoon/scr2.jpg" style="width: 112.5%">
-                </div>
-                <div class="mySlides2 fade" style="translate: 6.25% 0">
-                    <img src="img/index/comingsoon/scr3.jpg" style="width: 112.5%">
-                </div>
-                <a class="prev vhs" onclick="plusSlides(-1, 1)"><img src="img/index/arrowprev.png"
-                        style="translate: -155% -35%; max-width:35%" alt=""></a>
-                <a class="next vhs" onclick="plusSlides(1, 1)"><img src="img/index/arrownext.png"
-                        style="translate: 165% -35%; max-width:35%" alt=""></a>
+            <div class="mySlides1 fade">
+                <img src="img/index/dreampools/scr2.jpg">
             </div>
+            <div class="mySlides1 fade">
+                <img src="img/index/dreampools/scr3.jpg">
+            </div>
+            <div class="mySlides1 fade">
+                <img src="img/index/dreampools/scr4.jpg">
+            </div>
+            <div class="mySlides1 fade">
+                <img src="img/index/dreampools/scr5.jpg">
+            </div>
+            <div class="mySlides1 fade">
+                <img src="img/index/dreampools/scr6.jpg">
+            </div>
+            <div class="mySlides1 fade">
+                <img src="img/index/dreampools/scr7.jpg">
+            </div>
+            <div class="mySlides1 fade">
+                <img src="img/index/dreampools/scr8.jpg">
+            </div>
+            <div class="mySlides1 fade">
+                <img src="img/index/dreampools/scr9.jpg">
+            </div>
+            <a class="prev vhs" onclick="plusSlides(-1, 0)"><img src="img/index/arrowprev.png"
+                    style="translate: -155% -35%; max-width:35%" alt=""></a>
+            <a class="next vhs" onclick="plusSlides(1, 0)"><img src="img/index/arrownext.png"
+                    style="translate: 165% -35%; max-width:35%" alt=""></a>
+                <h2 class="dreampools vhs">DREAMPOOLS</h2>
+            <div class="roboto dreampoolsText">
+                Step into an immersive and enigmatic labyrinth, where every twist and turn reveals new mysteries in
+                the aesthetics of an uncanny pool-like world. With a non-linear structure, you'll have the freedom
+                to explore the depths of this captivating realm firsthand. Decipher the puzzles within the popular
+                dreampools of the internet.</div>
+        </div>
+        <div class="slideshow secondObject comingSoonSlideshow">
+            <p class="upcomingMaps vhs">UPCOMING MAPS</p>
+            <div class="upcomingMapsText roboto">
+                For the moment, our efforts are aimed at the development of multiple maps, and we nurture a compelling
+                vision to extend further the frontiers of liminal spaces. Our ambitious goal is to magnify these
+                spaces to their utmost potential, crafting an immersive and unparalleled experience that surpasses
+                your expectations.</div>
+            <div class="mySlides2 fade" style="display: block">
+                <img src="img/index/comingsoon/scr1.jpg">
+            </div>
+            <div class="mySlides2 fade">
+                <img src="img/index/comingsoon/scr2.jpg">
+            </div>
+            <div class="mySlides2 fade">
+                <img src="img/index/comingsoon/scr3.jpg">
+            </div>
+            <a class="prev vhs" onclick="plusSlides(-1, 1)"><img src="img/index/arrowprev.png"
+                    style="translate: -155% -35%; max-width:35%" alt=""></a>
+            <a class="next vhs" onclick="plusSlides(1, 1)"><img src="img/index/arrownext.png"
+                    style="translate: 165% -35%; max-width:35%" alt=""></a>
         </div>
     </section>
-    <section class="responsive">
-        <img src="img/index/faq.jpg" alt="" style="width: 100%; padding-bottom: 8%; z-index: 2">
-        <div class="divFix" style="height: 1rem;"> <!-- MFW background-image:(img) doesn't wanna work -->
-            <h3 class="vhs thirdObject"
-                style="font-weight:100; font-size: 140px; text-align: centre; translate: 0 -680%; -webkit-text-stroke: 3px #000000; text-shadow: 0 0 10px rgba(0, 0, 0, 0.8), 0 0 20px rgba(0, 0, 0, 0.5), 0 0 30px rgba(0, 0, 0, 0.3);">
-                FAQ</h3>
-            <ul class="roboto fourthObject"
-                style="background-color: rgba(0, 0, 0, 0.33); font-weight: 100; font-size: 32px; text-align: left; translate: 0 -125%; padding-left: 3.5%;">
-                <br>
-                <li><b> Will there be more maps aside from the "Dreampools"?</b><br>
-                    Yes. We re actively developing the next batch of maps and will be published alongside the full
-                    release.<br>
-                    <br>
-                </li>
-                <li><b> Will there be a co-op mode?</b><br>
-                    No. Dreamcore is aimed to be a singleplayer psychological horror experience.<br>
-                    <br>
-                </li>
-                <li><b> Will there be any lore?</b><br>
-                    There is no unified lore, each map will have its unique storytelling and independent background.<br>
-                    <br>
-                </li>
-                <li><b> Will there be any enemy?</b><br>
-                    No. Dreamcore is a psychological horror oriented title. You won't be chased and neither be able to
-                    die.<br>
-                    <br>
-                </li>
-                <li><b> Will there be a VR release?</b><br>
-                    Maybe after publishing the full game.<br>
-                    <br>
-                </li>
-                <li><b>Will you include Level 0?</b><br>
-                    Maybe :)<br></li>
-                <br>
-            </ul>
-        </div>
+    <section class="faqDummy objFadeIn">
+        <img class="faqBg" src="img/index/faq.jpg" alt="">
+            <div class="faq roboto">   
+                <h3 class="vhs thirdObject">FAQ</h3>
+                <div class="fourthObject" style="display: flex;" >
+                    <b><p>Will there be more maps aside from the "Dreampools"?</b><br>
+                        Yes. We re actively developing the next batch of maps and will be published alongside the full
+                        release.</p>
+                    
+                    <b><p>Will there be a co-op mode?</b><br>
+                        No. Dreamcore is aimed to be a singleplayer psychological horror experience.</p>
+                    
+                    <b><p>Will there be any lore?</b><br>
+                        There is no unified lore, each map will have its unique storytelling and independent background.</p>
+                </div>
+                    <div class="closeDummy" style="display: flex;">
+                        <b><p>Will there be any enemy?</b><br>
+                            No. Dreamcore is a psychological horror oriented title. You won't be chased and neither be able to
+                            die.</p>
+
+                        <b><p>Will there be a VR release?</b><br>
+                            Maybe after publishing the full game.</p>
+
+                        <b><p>Will you include Level 0?</b><br>
+                            Maybe :)</p>
+                    </div>
+                </div>
+            </div>
     </section>
-    <section class="responsive" style="translate: 0 -5%; padding: 5% 0 12% 0">
+    <section class="contactUs objFadeIn">
         <div>
-            <h4 class="vhs"
-                style="font-weight: 1; display: inline-block; font-size: 100px; translate: 0 -2rem;">
-                CONTACT US</h4>
-                <p class="roboto" style="font-weight: 100; font-size: 24px;">for
-                    further communication and business inquires</p>
-                <a href="mailto:info@dreamcoregame.com" class="roboto btn" style="translate: 0 40%; padding: 2rem">Send us an E-MAIL <br><br> info@dreamcoregame.com</a>
-                <br><br><br><br><br>
-                <a target="_blank" href="https://drive.google.com/drive/folders/1BfNOhqlQ5p2CtWdmXoWuoQySnOkgSa3X" class="roboto btn" style="translate: 0 50%; padding: 1rem 4rem 1rem 4rem">Press Kit</a>
+            <h4 class="vhs">CONTACT US</h4>
+            <p class="roboto">for further communication and business inquires</p>
+            <a href="mailto:info@dreamcoregame.com" class="roboto btn">Send us an E-MAIL <br><br> info@dreamcoregame.com</a>
+            <br><br><br><br><br>
+            <a target="_blank" href="https://drive.google.com/drive/folders/1BfNOhqlQ5p2CtWdmXoWuoQySnOkgSa3X" class="dummy roboto btn">Press Kit</a>
         </div>
     </section>
     <footer>
         <div style="background-color: #0d0d0d; box-shadow: 0px 0px 15px 10px #0d0d0d">
             <br>
-            <p style="font-weight: bold; text-align: left; padding-left: 2%; color: #6f6f6f">Copyright ©2023 ValenQpr.
-                All rights reserved.</p>
-            <p style="font-weight: bold; text-align: right; padding-right: 2%; translate: 0 -100%; color: #6f6f6f">
-                Webpage designed by <a target="_blank" href="https://www.linkedin.com/in/facundo-anasco/"
-                    style="color: #FFFFFF">Facundo Añasco</a></p>
+            <p>Copyright ©2023 ValenQpr. All rights reserved.</p>
+            <p class="facubo"> Webpage designed by <a target="_blank" href="https://www.linkedin.com/in/facundo-anasco/" style="color: #FFFFFF">Facundo Añasco</a></p>
         </div>
     </footer>
 </body>
