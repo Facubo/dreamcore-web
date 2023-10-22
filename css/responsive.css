@@ -489,7 +489,7 @@
 
 @media (max-width: 360px) and (max-width: 320px) {
     main {
-        translate: 0 -13rem;
+        translate: 0 -15rem;
     }
 }
 
@@ -497,7 +497,7 @@
 @media (max-width: 375px) and (max-height: 667px) {
 
     main {
-        translate: 0 -12rem;
+        translate: 0 -15rem;
     }
 
     .prev,
