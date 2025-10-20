@@ -1,0 +1,929 @@
+@media (max-width:2560px) and (max-height:1440px) {
+    .background {
+        background-size: 102%;
+        background-position: 0 -16rem;
+    }
+
+    main {
+        scale: 1.25;
+        translate: 0 6rem
+    }
+
+    .dreamcore-logo-splashscreen {
+        top: -12%;
+        scale: 0.4
+    }
+
+    .splash-screen {
+        margin-top: 17rem;
+        scale: .95
+    }
+
+    .slideshow-container-dreampools,
+    .slideshow-container-upcoming-maps {
+        margin: 40rem 0 40rem 0;
+        scale: 1.45
+    }
+
+    .bottom-social-buttons {
+        margin-top: 0;
+        scale: 1
+    }
+
+    .faq-wrapper {
+        scale: 1.4;
+    }
+
+    .contact-us-container {
+        scale: 1.4;
+        padding: 40rem 0 20rem 0;
+    }
+
+    .footer-container {
+        padding: 2rem;
+        padding-bottom: 4rem;
+    }
+
+    .copyright,
+    .facubo,
+    p.facubo>a {
+        font-size: 2rem;
+    }
+
+}
+
+@media (max-width:1920px) and (max-height:1080px) {
+    .background {
+        background-size: 100%;
+        background-position: inherit
+    }
+
+    .dreamcore-logo-splashscreen {
+        scale: 0.3;
+        top: -4%;
+    }
+
+    main {
+        scale: inherit;
+        translate: inherit
+    }
+
+    .splash-screen {
+        margin-top: 13rem;
+        scale: 1
+    }
+
+    .bottom-social-buttons {
+        scale: 1;
+        margin-top: 0rem;
+    }
+
+    .slideshow-container-dreampools,
+    .slideshow-container-upcoming-maps {
+        margin: 10rem 0 20rem 0;
+        scale: 1.1
+    }
+
+    .faq-wrapper {
+        scale: 1;
+    }
+
+    .faq-title {
+        font-size: 7rem;
+    }
+
+
+    .contact-us-container {
+        scale: 1;
+        padding: 0;
+    }
+
+    .footer-container {
+        padding: 1.5rem;
+        padding-bottom: 2.5rem;
+    }
+
+    .copyright,
+    .facubo,
+    p.facubo>a {
+        font-size: 1rem;
+    }
+
+
+}
+
+@media (max-width:1680px) and (max-height:1050px) {
+    .background {
+        background-size: 102%;
+        background-position: 0 -1rem;
+    }
+
+    main {
+        scale: 0.9;
+        translate: 0 -2rem
+    }
+
+    .dreamcore-logo-splashscreen {
+        scale: 0.3;
+        top: -20%;
+    }
+
+    .splash-screen {
+        margin-top: 13rem;
+        scale: 1
+    }
+
+    .slideshow-container-dreampools,
+    .slideshow-container-upcoming-maps {
+        scale: .95
+    }
+
+    .faq-wrapper {
+        scale: .8;
+    }
+
+    .contact-us-container {
+        translate: 0 3rem
+    }
+}
+
+@media (max-width:1600px) and (max-height:900px) {
+    .background {
+        background-size: 100%;
+        background-position: 0 -1rem;
+    }
+
+    main {
+        scale: 0.8;
+        translate: 0 -4rem
+    }
+
+    .dreamcore-logo-splashscreen {
+        scale: 0.27;
+        top: -23%;
+    }
+
+    .splash-screen {
+        margin-top: 11rem;
+        scale: 1
+    }
+
+    .slideshow-container-dreampools,
+    .slideshow-container-upcoming-maps {
+        scale: .9
+    }
+
+    .contact-us-container {
+        scale: .9;
+        translate: 0 7rem
+    }
+}
+
+@media (max-width:1440px) and (max-height:1080px) {
+    .background {
+        background-size: 115%;
+        background-position: -1rem 3rem;
+    }
+
+    main {
+        scale: 0.9;
+        translate: 0 -2rem
+    }
+
+    .slideshow-container-dreampools,
+    .slideshow-container-upcoming-maps {
+        scale: .8
+    }
+
+    .faq-title {
+        translate: 0;
+    }
+}
+
+@media (max-width: 1440px) and (max-height: 900px) {
+    .background {
+        background-size: 100%;
+        background-position: 0 4rem;
+    }
+
+    main {
+        scale: 0.8;
+        translate: 0 -4rem
+    }
+
+    .faq-title {
+        font-size: 7rem;
+    }
+
+    .faq button .faq-title-text,
+    .faq .faq-content p {
+        font-size: 1.5rem;
+    }
+
+
+    .slideshow-container-dreampools,
+    .slideshow-container-upcoming-maps {
+        scale: .77
+    }
+}
+
+@media (max-width: 1366px) and (max-height: 768px) {
+    .background {
+        background-size: 102%;
+        background-position: 0 -1rem;
+    }
+
+    main {
+        scale: 0.6;
+        translate: 0 -8rem
+    }
+
+    .slideshow-container-dreampools,
+    .slideshow-container-upcoming-maps {
+        scale: .77
+    }
+
+    .faq-title {
+        font-size: 7rem;
+    }
+
+    .faq button .faq-title-text,
+    .faq .faq-content p {
+        font-size: 1.5rem;
+    }
+
+    .contact-us-container {
+        scale: .8;
+        translate: 0 10rem;
+    }
+}
+
+@media (max-width: 1280px) and (max-height: 1024px) {
+    .background {
+        background-size: 115%;
+        background-position: -2rem 4rem;
+    }
+
+    main {
+        scale: 0.5;
+        translate: 0 -25rem
+    }
+
+    .dreamcore-logo-splashscreen {
+        scale: 0.3;
+        top: -23%;
+    }
+
+    .splash-screen {
+        margin-top: 11rem;
+        scale: 1
+    }
+
+    .bottom-social-buttons {
+        scale: 1;
+        margin-top: 0rem;
+    }
+
+    .slideshow-container-dreampools,
+    .slideshow-container-upcoming-maps {
+        scale: .7
+    }
+
+    .faq-title {
+        font-size: 7rem;
+    }
+
+    .faq button .faq-title-text,
+    .faq .faq-content p {
+        font-size: 1.5rem;
+    }
+
+
+    .contact-us-container {
+        scale: .9;
+        translate: 0 4rem
+    }
+}
+
+@media (max-width: 1280px) and (max-height: 960px) {
+    .background {
+        background-size: 115%;
+        background-position: -2rem 4rem;
+    }
+
+    main {
+        scale: .5;
+        translate: 0 -8rem
+    }
+
+    .dreamcore-logo-splashscreen {
+        scale: 0.4;
+        top: -23%;
+    }
+
+    .splash-screen {
+        margin-top: 20rem;
+        scale: 1.5
+    }
+
+    .bottom-social-buttons {
+        scale: 1.5;
+        margin-top: 9rem;
+    }
+
+    .slideshow-container-dreampools,
+    .slideshow-container-upcoming-maps {
+        scale: .72
+    }
+
+    .faq-title {
+        font-size: 6rem !important;
+    }
+
+    .faq button .faq-title-text,
+    .faq .faq-content p {
+        font-size: 1.4rem;
+    }
+
+    .contact-us-container {
+        scale: .9;
+        translate: 0 4rem
+    }
+}
+
+@media (max-width: 1280px) and (max-height: 800px) {
+    .background {
+        background-size: 115%;
+        background-position: -2rem 4rem;
+    }
+
+    main {
+        scale: 0.5;
+        translate: 0 -10rem
+    }
+
+    .slideshow-container {
+        scale: .73
+    }
+
+    .faq-title {
+        font-size: 1rem;
+    }
+
+    .contact-us-wrapper {
+        scale: .75;
+        translate: 0 -10rem
+    }
+}
+
+@media (max-width: 1280px) and (max-height: 768px) {
+    .background {
+        background-size: 100%;
+        background-position: 0 -3rem;
+    }
+
+    main {
+        scale: 0.4;
+        translate: 0 -15rem
+    }
+
+    .slideshow-container {
+        scale: .73
+    }
+
+    .faq-title {
+        font-size: 3rem;
+    }
+
+    .contact-us-container {
+        scale: .75;
+        translate: 0 14rem
+    }
+}
+
+@media (max-width: 1280px) and (max-height: 720px) {
+    .background {
+        background-size: 100%;
+        background-position: 0 -3rem;
+    }
+
+    main {
+        scale: 0.38;
+        translate: 0 -17rem
+    }
+
+    .slideshow-container {
+        scale: .73
+    }
+
+    .slideshow-container-dreampools,
+    .slideshow-container-upcoming-maps {
+        margin: 10rem 0 20rem 0;
+    }
+
+
+    .faq-title {
+        font-size: 6rem
+    }
+
+    .faq button .faq-title-text,
+    .faq .faq-content p {
+        font-size: 1.4rem;
+    }
+
+    .faq button .icon {
+        display: inline;
+        position: absolute;
+        right: 0;
+        top: 0;
+        bottom: 0;
+        scale: 0.4;
+        width: max-content;
+    }
+
+    .contact-us-container {
+        translate: 0;
+    }
+
+
+    .contact-us-container {
+        scale: .75;
+        translate: 0 14rem
+    }
+}
+
+@media (max-width: 1024px) or (max-width: 1366px) {
+    .slideshow-wrapper {
+        scale: .7
+    }
+}
+
+@media (max-width: 1024px) and (max-height: 768px) {
+
+    .faq-title {
+        font-size: 7rem
+    }
+
+    .slideshow-wrapper {
+        scale: .8
+    }
+
+    .contact-us-wrapper {
+        translate: 0 -3rem;
+    }
+}
+
+@media (max-width: 1366px) {
+    .slideshow-wrapper {
+        scale: .9
+    }
+}
+
+@media (max-width: 720px) and (max-height: 540px) {
+
+    main {
+        scale: .35
+    }
+
+    .slideshow-wrapper {
+        scale: .55;
+    }
+}
+
+@media (max-width: 540px) {
+    main {
+        scale: .25
+    }
+
+    .slideshow-wrapper {
+        scale: .55
+    }
+
+    /* SLIDESHOW */
+
+    .switch-text {
+        translate: 0 -100%
+    }
+
+    .slideshow-and-arrows-switch {
+        translate: 0 100%;
+    }
+
+    .prev,
+    .next {
+        position: absolute;
+        display: block;
+        justify-self: center;
+        translate: 0 -11rem;
+        scale: 1.3 !important;
+        height: max-content;
+        margin: 2.5rem;
+    }
+
+    .prev {
+        padding-right: 10rem;
+        left: 0
+    }
+
+    .next {
+        padding-left: 10rem;
+        right: 0
+    }
+
+    .next-prev-div {
+        border-width: 0px;
+    }
+
+    .next-prev-div:hover {
+        border-color: rgba(0, 0, 0, 0);
+    }
+
+    .images {
+        height: 720px
+    }
+
+    .slideshow-container-dreampools,
+    .slideshow-container-upcoming-maps {
+        margin: 10rem 0 20rem 0;
+    }
+
+    .dreampools-slideshow,
+    .upcoming-maps-slideshow {
+        display: inline-block;
+        translate: 0 !important;
+        margin: 0 !important;
+    }
+
+    .upcoming-maps-slideshow {
+        translate: 0 -20rem !important;
+    }
+
+    .slideshow-wrapper {
+        text-align: center;
+        margin-top: -10rem;
+    }
+
+    .dreampools-slideshow-text,
+    .upcoming-maps-slideshow-text {
+        display: flex;
+        padding: 2rem;
+        font-size: 3rem;
+        width: 50ch
+    }
+
+    .slideshow-titles {
+        font-size: 10rem;
+        width: 10ch
+    }
+}
+
+@media (max-width: 430px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    /* BG */
+
+    .background {
+        display: none;
+        opacity: 0;
+    }
+
+    .background-mobile {
+        background-position: -33.5rem 0;
+        background-size: 420% !important;
+    }
+
+    /* NAV */
+
+    .logo-image {
+        display: none;
+    }
+
+    .logo-only {
+        display: inline;
+        padding-right: 50vw;
+        overflow: hidden
+    }
+
+    .dreamcore-title {
+        font-size: 9rem;
+        line-height: 7rem;
+    }
+
+    .title-sub-text {
+        font-size: 2rem;
+        padding-bottom: 3rem;
+        line-height: 2rem;
+    }
+
+    iframe {
+        width: 30rem;
+        margin: 1rem !important;
+    }
+
+    .nav-text {
+        display: none;
+    }
+
+    .nav-shadow {
+        box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 0);
+    }
+
+    /* MAIN */
+
+    .dreamcore-logo-splashscreen {
+        scale: .35
+    }
+
+    main {
+        scale: 0.4;
+        translate: 0 -20rem;
+    }
+
+    .unreal,
+    .steam {
+        display: none;
+    }
+
+    .steam-mobile,
+    .discord {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 0rem;
+        scale: 2;
+        padding: 3rem;
+    }
+
+    .bottom-social-buttons {
+        translate: 0 -3rem;
+        scale: 0.8
+    }
+
+    .scroll-down {
+        display: none;
+    }
+
+    /* SLIDESHOW */
+
+    .slideshow-titles {
+        font-size: 6rem;
+        width: 10ch
+    }
+
+    .slideshow-container-dreampools {
+        margin-top: -30rem;
+    }
+
+    .slideshow-container-upcoming-maps {
+        margin-top: -10rem;
+        margin-bottom: -20rem;
+    }
+
+    .dreampools-slideshow-text,
+    .upcoming-maps-slideshow-text {
+        font-size: 2rem;
+        width: 35ch
+    }
+
+    .images {
+        height: 310px
+    }
+
+    .slideshow-wrapper {
+        scale: .9
+    }
+
+    /* FAQ */
+
+    .faq .faq-item {
+        width: 25rem;
+    }
+
+    .faq-title {
+        font-size: 6rem;
+    }
+
+    .faq button .faq-title-text,
+    .faq .faq-content p {
+        font-size: 1rem;
+    }
+
+    .faq button .icon {
+        translate: 3rem 0;
+        scale: 0.3;
+    }
+
+    /* CONTACT US */
+
+    .contact-us-wrapper {
+        scale: 1
+    }
+
+    h4 {
+        font-size: 4rem;
+    }
+
+    .contact-us-text {
+        font-size: 1.5rem;
+        width: 23ch
+    }
+
+    .contact-us-buttons {
+        display: inline-flex;
+        width: max-content
+    }
+
+    .contact-us-anchors {
+        font-size: 1rem;
+        padding: 1rem
+    }
+
+    /* FOOTER */
+
+    .footer-container {
+        justify-content: center;
+        padding-bottom: 1.5rem;
+    }
+
+    .copyright {
+        position: relative;
+        left: auto;
+        text-align: center;
+        padding-bottom: 1rem !important
+    }
+
+    .facubo {
+        position: relative;
+        right: auto;
+        text-align: center;
+    }
+}
+
+@media (max-width: 415px) {
+
+    iframe {
+        width: 28rem;
+    }
+
+    .background-mobile {
+        background-size: 350%;
+        background-position: -33.5rem 4rem;
+    }
+
+    .slideshow-container-dreampools {
+        margin-top: -20rem;
+    }
+
+    .slideshow-container-upcoming-maps {
+        margin-top: -10rem;
+        margin-bottom: -20rem;
+    }
+
+    .images {
+        height: 270px
+    }
+}
+
+@media (max-width: 375px) and (max-height: 667px) {
+    .slideshow-container-dreampools {
+        margin-top: -30rem;
+    }
+}
+
+@media (max-width: 360px) and (max-width: 320px) {
+    main {
+        translate: 0 -15rem;
+    }
+
+    .contact-us-wrapper {
+        translate: 0;
+    }
+}
+
+
+@media (max-width: 375px) {
+
+    main {
+        translate: 0 -24rem;
+        scale: .35
+    }
+
+    .dreamcore-logo-splashscreen {
+        scale: .35
+    }
+
+    .prev,
+    .next {
+        translate: 0 -11rem;
+        scale: 1.3 !important;
+        margin: 2.5rem;
+    }
+
+    .slideshow-titles {
+        font-size: 5rem;
+    }
+
+    .dreampools-slideshow-text,
+    .upcoming-maps-slideshow-text {
+        font-size: 2rem;
+        width: 30ch
+    }
+
+    .faq-title {
+        font-size: 8rem;
+        padding: 2rem;
+    }
+
+    .faq-text-title {
+        font-size: 2rem;
+        font-weight: bold;
+    }
+
+    .faq-text {
+        font-size: 2rem;
+        width: fit-content;
+    }
+
+    h4 {
+        font-size: 4rem;
+    }
+
+    .contact-us-wrapper {
+        translate: 0 -3rem;
+    }
+}
+
+@media (max-width: 320px) {
+
+    .dreamcore-logo-splashscreen {
+        scale: .3
+    }
+
+    .background-mobile {
+        background-size: 450%;
+        background-position: -33.5rem 4rem;
+    }
+
+    .slideshow-wrapper {
+        scale: .8
+    }
+
+    .faq-wrapper {
+        scale: .7
+    }
+
+    .contact-us-wrapper {
+        scale: .9
+    }
+}
+
+@media (max-width: 280px) {
+
+    .dreamcore-logo-splashscreen {
+        scale: .25
+    }
+
+    iframe {
+        width: 28rem;
+    }
+
+    .nav-icons {
+        width: 48px;
+        height: 48px;
+    }
+
+    .logo-only {
+        height: 3rem;
+    }
+
+    .background-mobile {
+        background-size: 550%;
+        background-position: -40rem 3rem;
+    }
+
+    .prev,
+    .next {
+        scale: 0.9 !important;
+        translate: 0 -9rem;
+        margin: 1rem;
+    }
+
+    .images {
+        height: 250px
+    }
+
+    .slideshow-wrapper {
+        scale: .8
+    }
+
+    .faq-wrapper {
+        scale: .6
+    }
+
+    .contact-us-wrapper {
+        scale: .75
+    }
+
+}

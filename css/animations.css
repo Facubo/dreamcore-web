@@ -1,0 +1,71 @@
+.fade-in-and-translate {
+    -webkit-animation: fadeintranslate;
+    -moz-animation: fadeintranslate;
+    -ms-animation: fadeintranslate;
+    -o-animation: fadeintranslate;
+    animation: fadeintranslate;
+    animation-duration: 2s;
+}
+
+@keyframes fadeintranslate {
+    0% {
+        opacity: 0;
+        transform: translateY(-100px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in-and-translate-delayed {
+    -webkit-animation: fadeintranslatedelay;
+    -moz-animation: fadeintranslatedelay;
+    -ms-animation: fadeintranslatedelay;
+    -o-animation: fadeintranslatedelay;
+    animation: fadeintranslatedelay;
+    animation-duration: 2s;
+}
+
+@keyframes fadeintranslatedelay {
+    0% {
+        opacity: 0;
+        transform: translateY(-200px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.fade-in {
+    -webkit-animation: fadein;
+    -moz-animation: fadein;
+    -ms-animation: fadein;
+    -o-animation: fadein;
+    animation: fadein;
+    animation-duration: 5s;
+}
+
+.scrolldown-animation {
+    animation: scrolldown;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out
+}
+
+@keyframes scrolldown {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}

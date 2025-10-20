@@ -1,0 +1,9 @@
+.first-slideshow,
+.second-slideshow {
+  display: none;
+}
+
+.prev,
+.next {
+  position: relative;
+}
